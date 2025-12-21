@@ -10,6 +10,8 @@
 
 💻 GitHub:https://github.com/Sowmya-Punna
 
+Naukri profile: https://www.naukri.com/mnjuser/profile?id=&altresid
+
 🛠️ Core Skills
 
 📊 Data & BI Tools
