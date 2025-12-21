@@ -10,4 +10,43 @@
 
 💻 GitHub:https://github.com/Sowmya-Punna
 
+🛠️ Core Skills
+
+📊 Data & BI Tools
+
+Power BI (DAX, Power Query)
+
+SQL
+
+Python (Pandas, NumPy)
+
+Data Cleaning & Transformation
+
+Data Modeling (Star & Snowflake Schema)
+
+📈 Analytics & Statistics
+
+Data Analysis
+
+Descriptive & Inferential Statistics
+
+Exploratory Data Analysis (EDA)
+
+📉 Real Time Analyst
+
+Monitoring
+
+Real time analysis
+
+Reporting 
+
+Dashboard Automation
+
+🧠 Problem Solving
+
+Analytical Thinking
+
+Insight Generation
+
+Decision Support
 
